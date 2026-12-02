@@ -1,0 +1,12 @@
+.bar { position: sticky; top: 0; z-index: 20; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--s-3); padding: 12px var(--gutter); background: var(--bg); border-bottom: 1px solid var(--border); font-family: var(--font-display), sans-serif; }
+.brand { min-height: 44px; display: flex; flex-direction: column; justify-content: center; text-decoration: none; font-weight: 500; line-height: 1.15; letter-spacing: -0.01em; }
+.brand span { font-weight: 400; font-size: var(--t-caption); color: var(--fg-muted); letter-spacing: 0; }
+.nav { display: none; }
+.nav a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.nav a:hover { text-decoration: underline; }
+@media (max-width: 380px) { .cta { padding: 0 14px; font-size: 0.9375rem; } }
+@media (min-width: 900px) {
+  .bar { grid-template-columns: 1fr auto 1fr; }
+  .nav { display: flex; gap: var(--s-5); }
+  .cta { justify-self: end; }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "site-andrea-goncalves",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "poster": "node scripts/poster.mjs",
+    "dev": "next dev -p 3101",
+    "build": "next build",
+    "start": "python3 -m http.server 3101 -d out"
+  },
+  "dependencies": {
+    "next": "^14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

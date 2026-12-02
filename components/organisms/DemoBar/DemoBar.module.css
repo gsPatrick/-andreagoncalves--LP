@@ -1,0 +1,2 @@
+.bar { background: var(--night); color: var(--night-fg); padding: 10px var(--gutter); font-family: var(--font-display), sans-serif; font-size: var(--t-caption); line-height: 1.35; letter-spacing: 0.005em; }
+.bar a { display: inline-block; padding: 12px 0; margin: -12px 0; }

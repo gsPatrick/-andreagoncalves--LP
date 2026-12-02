@@ -1,0 +1,3 @@
+.word { display: inline-block; }
+.hidden .word { opacity: 0; transform: translateY(0.35em); }
+.shown .word { opacity: 1; transform: none; transition: opacity var(--narrative) var(--ease-out), transform var(--narrative) var(--ease-out); }

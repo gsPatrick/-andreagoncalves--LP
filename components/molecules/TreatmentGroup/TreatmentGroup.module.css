@@ -1,0 +1,21 @@
+.group { border-top: 1px solid var(--fg); padding: var(--s-4) 0 var(--s-6); display: block; }
+.legend { float: left; width: 100%; padding: 0; margin-bottom: var(--s-3); font-family: var(--font-display), sans-serif; font-size: var(--t-title); line-height: 1; letter-spacing: -0.03em; }
+.list { clear: both; display: grid; }
+.item { position: relative; display: flex; align-items: center; gap: 14px; min-height: 52px; cursor: pointer; border-bottom: 1px solid var(--border); }
+.name { font-family: var(--font-display), sans-serif; font-size: 1.125rem; line-height: 1.2; padding: 10px 0; transition: transform var(--base) var(--ease-out); }
+.input {
+  appearance: none; flex: none; width: 22px; height: 22px; margin: 0; cursor: pointer;
+  border: 1.5px solid var(--fg); border-radius: var(--radius); display: grid; place-items: center;
+  transition: background-color var(--fast) var(--ease-out), border-color var(--fast) var(--ease-out);
+}
+.input::after { content: ""; width: 10px; height: 5px; border: solid var(--accent-fg); border-width: 0 0 2px 2px; transform: translateY(-2px) rotate(-45deg) scale(0); transition: transform var(--fast) var(--ease-out); }
+.input:checked { background: var(--accent); border-color: var(--accent); }
+.input:checked::after { transform: translateY(-2px) rotate(-45deg) scale(1); }
+.input:checked + .name { color: var(--accent-strong); }
+@media (hover: hover) { .item:hover .name { transform: translateX(6px); } .item:hover .input { border-color: var(--accent); } }
+
+@media (min-width: 900px) {
+  .group { padding-bottom: var(--s-7); }
+  .legend { width: 33.333%; margin: 0; }
+  .list { clear: none; margin-left: 33.333%; grid-template-columns: 1fr 1fr; column-gap: var(--s-5); }
+}
